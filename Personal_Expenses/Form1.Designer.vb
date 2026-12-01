@@ -80,10 +80,11 @@ Partial Class Form1
         'CheckBox2
         '
         Me.CheckBox2.AutoSize = True
+        Me.CheckBox2.Font = New System.Drawing.Font("Microsoft YaHei", 7.8!, CType((System.Drawing.FontStyle.Bold Or System.Drawing.FontStyle.Italic), System.Drawing.FontStyle), System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.CheckBox2.Location = New System.Drawing.Point(348, 278)
         Me.CheckBox2.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
         Me.CheckBox2.Name = "CheckBox2"
-        Me.CheckBox2.Size = New System.Drawing.Size(138, 20)
+        Me.CheckBox2.Size = New System.Drawing.Size(135, 23)
         Me.CheckBox2.TabIndex = 6
         Me.CheckBox2.Text = "Show Password"
         Me.CheckBox2.UseVisualStyleBackColor = True
