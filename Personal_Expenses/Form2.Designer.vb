@@ -49,55 +49,67 @@ Partial Class Form2
         '
         'Label1
         '
-        Me.Label1.BackColor = System.Drawing.Color.Honeydew
-        Me.Label1.Font = New System.Drawing.Font("Arial Rounded MT Bold", 12.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label1.Location = New System.Drawing.Point(214, 0)
+        Me.Label1.BackColor = System.Drawing.Color.Teal
+        Me.Label1.Font = New System.Drawing.Font("Arial Rounded MT Bold", 21.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label1.ForeColor = System.Drawing.SystemColors.ActiveCaptionText
+        Me.Label1.Location = New System.Drawing.Point(160, 0)
+        Me.Label1.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(778, 81)
+        Me.Label1.Size = New System.Drawing.Size(584, 66)
         Me.Label1.TabIndex = 0
         Me.Label1.Text = "Dashboard"
         '
         'Button1
         '
-        Me.Button1.Location = New System.Drawing.Point(11, 43)
+        Me.Button1.Font = New System.Drawing.Font("Arial", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Button1.Location = New System.Drawing.Point(11, 35)
+        Me.Button1.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Button1.Name = "Button1"
-        Me.Button1.Size = New System.Drawing.Size(178, 38)
+        Me.Button1.Size = New System.Drawing.Size(134, 31)
         Me.Button1.TabIndex = 1
         Me.Button1.Text = "Dashboard"
         Me.Button1.UseVisualStyleBackColor = True
         '
         'Button2
         '
-        Me.Button2.Location = New System.Drawing.Point(11, 116)
+        Me.Button2.Font = New System.Drawing.Font("Arial", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Button2.Location = New System.Drawing.Point(10, 120)
+        Me.Button2.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Button2.Name = "Button2"
-        Me.Button2.Size = New System.Drawing.Size(180, 36)
+        Me.Button2.Size = New System.Drawing.Size(135, 31)
         Me.Button2.TabIndex = 2
         Me.Button2.Text = "Income"
         Me.Button2.UseVisualStyleBackColor = True
         '
         'Button3
         '
-        Me.Button3.Location = New System.Drawing.Point(11, 214)
+        Me.Button3.Font = New System.Drawing.Font("Arial", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Button3.Location = New System.Drawing.Point(10, 219)
+        Me.Button3.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Button3.Name = "Button3"
-        Me.Button3.Size = New System.Drawing.Size(180, 34)
+        Me.Button3.Size = New System.Drawing.Size(135, 34)
         Me.Button3.TabIndex = 3
         Me.Button3.Text = "Expenses"
         Me.Button3.UseVisualStyleBackColor = True
         '
         'Button4
         '
-        Me.Button4.Location = New System.Drawing.Point(11, 315)
+        Me.Button4.Font = New System.Drawing.Font("Arial", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Button4.Location = New System.Drawing.Point(10, 312)
+        Me.Button4.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Button4.Name = "Button4"
-        Me.Button4.Size = New System.Drawing.Size(180, 39)
+        Me.Button4.Size = New System.Drawing.Size(135, 32)
         Me.Button4.TabIndex = 4
         Me.Button4.Text = "Report"
         Me.Button4.UseVisualStyleBackColor = True
         '
         'Button5
         '
-        Me.Button5.Location = New System.Drawing.Point(11, 537)
+        Me.Button5.Font = New System.Drawing.Font("Arial", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Button5.Location = New System.Drawing.Point(67, 435)
+        Me.Button5.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Button5.Name = "Button5"
-        Me.Button5.Size = New System.Drawing.Size(97, 47)
+        Me.Button5.Size = New System.Drawing.Size(75, 29)
         Me.Button5.TabIndex = 5
         Me.Button5.Text = "Logout"
         Me.Button5.UseVisualStyleBackColor = True
@@ -111,8 +123,9 @@ Partial Class Form2
         Me.Panel1.Controls.Add(Me.Button4)
         Me.Panel1.Controls.Add(Me.Button3)
         Me.Panel1.Location = New System.Drawing.Point(1, 0)
+        Me.Panel1.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Panel1.Name = "Panel1"
-        Me.Panel1.Size = New System.Drawing.Size(218, 593)
+        Me.Panel1.Size = New System.Drawing.Size(164, 482)
         Me.Panel1.TabIndex = 6
         '
         'Panel2
@@ -120,36 +133,41 @@ Partial Class Form2
         Me.Panel2.Controls.Add(Me.Label5)
         Me.Panel2.Controls.Add(Me.lblTotalExpenses)
         Me.Panel2.Controls.Add(Me.total)
-        Me.Panel2.Font = New System.Drawing.Font("Arial Narrow", 10.8!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Panel2.Location = New System.Drawing.Point(504, 148)
+        Me.Panel2.Font = New System.Drawing.Font("Arial Rounded MT Bold", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Panel2.ForeColor = System.Drawing.SystemColors.ActiveCaptionText
+        Me.Panel2.Location = New System.Drawing.Point(378, 120)
+        Me.Panel2.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Panel2.Name = "Panel2"
-        Me.Panel2.Size = New System.Drawing.Size(209, 117)
+        Me.Panel2.Size = New System.Drawing.Size(157, 95)
         Me.Panel2.TabIndex = 7
         '
         'Label5
         '
         Me.Label5.AutoSize = True
-        Me.Label5.Location = New System.Drawing.Point(23, 84)
+        Me.Label5.Location = New System.Drawing.Point(17, 68)
+        Me.Label5.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label5.Name = "Label5"
-        Me.Label5.Size = New System.Drawing.Size(100, 22)
+        Me.Label5.Size = New System.Drawing.Size(101, 17)
         Me.Label5.TabIndex = 2
         Me.Label5.Text = "All Expenses"
         '
         'lblTotalExpenses
         '
         Me.lblTotalExpenses.AutoSize = True
-        Me.lblTotalExpenses.Location = New System.Drawing.Point(35, 49)
+        Me.lblTotalExpenses.Location = New System.Drawing.Point(26, 40)
+        Me.lblTotalExpenses.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.lblTotalExpenses.Name = "lblTotalExpenses"
-        Me.lblTotalExpenses.Size = New System.Drawing.Size(18, 22)
+        Me.lblTotalExpenses.Size = New System.Drawing.Size(17, 17)
         Me.lblTotalExpenses.TabIndex = 1
         Me.lblTotalExpenses.Text = "0"
         '
         'total
         '
         Me.total.AutoSize = True
-        Me.total.Location = New System.Drawing.Point(4, 18)
+        Me.total.Location = New System.Drawing.Point(3, 15)
+        Me.total.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.total.Name = "total"
-        Me.total.Size = New System.Drawing.Size(116, 22)
+        Me.total.Size = New System.Drawing.Size(118, 17)
         Me.total.TabIndex = 0
         Me.total.Text = "Total Expenses"
         '
@@ -158,36 +176,41 @@ Partial Class Form2
         Me.Panel3.Controls.Add(Me.Label6)
         Me.Panel3.Controls.Add(Me.lblTotalIncome)
         Me.Panel3.Controls.Add(Me.totalIncome)
-        Me.Panel3.Font = New System.Drawing.Font("Arial Narrow", 10.8!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Panel3.Location = New System.Drawing.Point(264, 148)
+        Me.Panel3.Font = New System.Drawing.Font("Arial Rounded MT Bold", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Panel3.ForeColor = System.Drawing.SystemColors.ActiveCaptionText
+        Me.Panel3.Location = New System.Drawing.Point(198, 120)
+        Me.Panel3.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Panel3.Name = "Panel3"
-        Me.Panel3.Size = New System.Drawing.Size(207, 117)
+        Me.Panel3.Size = New System.Drawing.Size(155, 95)
         Me.Panel3.TabIndex = 8
         '
         'Label6
         '
         Me.Label6.AutoSize = True
-        Me.Label6.Location = New System.Drawing.Point(22, 84)
+        Me.Label6.Location = New System.Drawing.Point(16, 68)
+        Me.Label6.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label6.Name = "Label6"
-        Me.Label6.Size = New System.Drawing.Size(83, 22)
+        Me.Label6.Size = New System.Drawing.Size(85, 17)
         Me.Label6.TabIndex = 2
         Me.Label6.Text = "All Income"
         '
         'lblTotalIncome
         '
         Me.lblTotalIncome.AutoSize = True
-        Me.lblTotalIncome.Location = New System.Drawing.Point(19, 48)
+        Me.lblTotalIncome.Location = New System.Drawing.Point(14, 39)
+        Me.lblTotalIncome.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.lblTotalIncome.Name = "lblTotalIncome"
-        Me.lblTotalIncome.Size = New System.Drawing.Size(18, 22)
+        Me.lblTotalIncome.Size = New System.Drawing.Size(17, 17)
         Me.lblTotalIncome.TabIndex = 1
         Me.lblTotalIncome.Text = "0"
         '
         'totalIncome
         '
         Me.totalIncome.AutoSize = True
-        Me.totalIncome.Location = New System.Drawing.Point(4, 18)
+        Me.totalIncome.Location = New System.Drawing.Point(3, 15)
+        Me.totalIncome.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.totalIncome.Name = "totalIncome"
-        Me.totalIncome.Size = New System.Drawing.Size(99, 22)
+        Me.totalIncome.Size = New System.Drawing.Size(102, 17)
         Me.totalIncome.TabIndex = 0
         Me.totalIncome.Text = "Total Income"
         '
@@ -196,50 +219,56 @@ Partial Class Form2
         Me.Panel4.Controls.Add(Me.lblTransaction)
         Me.Panel4.Controls.Add(Me.Label4)
         Me.Panel4.Controls.Add(Me.transaction)
-        Me.Panel4.Font = New System.Drawing.Font("Arial Narrow", 10.8!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Panel4.Location = New System.Drawing.Point(748, 148)
+        Me.Panel4.Font = New System.Drawing.Font("Arial Rounded MT Bold", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Panel4.ForeColor = System.Drawing.SystemColors.ActiveCaptionText
+        Me.Panel4.Location = New System.Drawing.Point(561, 120)
+        Me.Panel4.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Panel4.Name = "Panel4"
-        Me.Panel4.Size = New System.Drawing.Size(205, 117)
+        Me.Panel4.Size = New System.Drawing.Size(154, 95)
         Me.Panel4.TabIndex = 9
         '
         'lblTransaction
         '
         Me.lblTransaction.AutoSize = True
-        Me.lblTransaction.Location = New System.Drawing.Point(25, 83)
+        Me.lblTransaction.Location = New System.Drawing.Point(19, 67)
+        Me.lblTransaction.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.lblTransaction.Name = "lblTransaction"
-        Me.lblTransaction.Size = New System.Drawing.Size(69, 22)
+        Me.lblTransaction.Size = New System.Drawing.Size(70, 17)
         Me.lblTransaction.TabIndex = 2
         Me.lblTransaction.Text = "Records"
         '
         'Label4
         '
         Me.Label4.AutoSize = True
-        Me.Label4.Location = New System.Drawing.Point(22, 48)
+        Me.Label4.Location = New System.Drawing.Point(16, 39)
+        Me.Label4.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(18, 22)
+        Me.Label4.Size = New System.Drawing.Size(17, 17)
         Me.Label4.TabIndex = 1
         Me.Label4.Text = "0"
         '
         'transaction
         '
         Me.transaction.AutoSize = True
-        Me.transaction.Location = New System.Drawing.Point(4, 18)
+        Me.transaction.Location = New System.Drawing.Point(3, 15)
+        Me.transaction.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.transaction.Name = "transaction"
-        Me.transaction.Size = New System.Drawing.Size(93, 22)
+        Me.transaction.Size = New System.Drawing.Size(95, 17)
         Me.transaction.TabIndex = 0
         Me.transaction.Text = "Transaction"
         '
         'Form2
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.BackColor = System.Drawing.Color.Teal
-        Me.ClientSize = New System.Drawing.Size(986, 596)
+        Me.BackColor = System.Drawing.Color.Honeydew
+        Me.ClientSize = New System.Drawing.Size(740, 484)
         Me.Controls.Add(Me.Panel4)
         Me.Controls.Add(Me.Panel3)
         Me.Controls.Add(Me.Panel2)
         Me.Controls.Add(Me.Panel1)
         Me.Controls.Add(Me.Label1)
+        Me.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Name = "Form2"
         Me.Text = "Form2"
         Me.Panel1.ResumeLayout(False)
