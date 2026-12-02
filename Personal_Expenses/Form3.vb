@@ -47,17 +47,19 @@ Public Class Form3
 
 
 
+
         Dim tableWidth As Integer = GetTableWidth()
 
         Dim idWidth As Integer = CInt(tableWidth * 0.1)
-        Dim dateWidth As Integer = CInt(tableWidth * 0.17)
-        Dim categoryWidth As Integer = CInt(tableWidth * 0.18)
-        Dim descriptionWidth As Integer = CInt(tableWidth * 0.25)
-        Dim amountWidth As Integer = CInt(tableWidth * 0.13)
+        Dim dateWidth As Integer = CInt(tableWidth * 0.15)
+        Dim categoryWidth As Integer = CInt(tableWidth * 0.17)
+        Dim descriptionWidth As Integer = CInt(tableWidth * 0.22)
+        Dim amountWidth As Integer = CInt(tableWidth * 0.14)
 
         Dim actionWidth As Integer = tableWidth -
-            idWidth - dateWidth - categoryWidth -
-            descriptionWidth - amountWidth
+    idWidth - dateWidth - categoryWidth -
+    descriptionWidth - amountWidth
+
 
 
         Dim header As New Panel With {
@@ -95,8 +97,9 @@ Public Class Form3
 
     Function GetTableWidth() As Integer
 
-        Return flpIncome.ClientSize.Width -
-           SystemInformation.VerticalScrollBarWidth - 10
+        Return Math.Max(300,
+        flpIncome.ClientSize.Width -
+        SystemInformation.VerticalScrollBarWidth - 20)
 
     End Function
 
@@ -442,6 +445,7 @@ Public Class Form3
 
 
     ' FORM LOAD
+
     Private Sub Form3_Load(sender As Object, e As EventArgs) Handles MyBase.Load
 
         flpIncome.FlowDirection = FlowDirection.TopDown
@@ -451,6 +455,7 @@ Public Class Form3
         flpIncome.Padding = New Padding(5)
 
         LoadIncomeData()
+
         flpIncome.AutoScrollPosition = New Point(0, 0)
 
     End Sub
@@ -512,6 +517,7 @@ Public Class Form3
         Me.Hide()
     End Sub
 
+
     Private Sub Form3_Resize(sender As Object, e As EventArgs) Handles MyBase.Resize
 
         If Me.WindowState <> FormWindowState.Minimized Then
@@ -519,6 +525,7 @@ Public Class Form3
         End If
 
     End Sub
+
 
 
     ' REFRESH INCOME WHEN FORM BECOMES ACTIVE
