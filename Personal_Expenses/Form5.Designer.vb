@@ -48,10 +48,10 @@ Partial Class Form5
         'Button5
         '
         Me.Button5.Font = New System.Drawing.Font("Arial Narrow", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Button5.Location = New System.Drawing.Point(79, 524)
-        Me.Button5.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
+        Me.Button5.Location = New System.Drawing.Point(59, 426)
+        Me.Button5.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Button5.Name = "Button5"
-        Me.Button5.Size = New System.Drawing.Size(103, 43)
+        Me.Button5.Size = New System.Drawing.Size(77, 35)
         Me.Button5.TabIndex = 5
         Me.Button5.Text = "Logout"
         Me.Button5.UseVisualStyleBackColor = True
@@ -59,8 +59,8 @@ Partial Class Form5
         'Button2
         '
         Me.Button2.Font = New System.Drawing.Font("Arial Narrow", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Button2.Location = New System.Drawing.Point(13, 183)
-        Me.Button2.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
+        Me.Button2.Location = New System.Drawing.Point(10, 149)
+        Me.Button2.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Button2.Name = "Button2"
         Me.Button2.Size = New System.Drawing.Size(168, 36)
         Me.Button2.TabIndex = 2
@@ -70,8 +70,8 @@ Partial Class Form5
         'Button4
         '
         Me.Button4.Font = New System.Drawing.Font("Arial Narrow", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Button4.Location = New System.Drawing.Point(13, 390)
-        Me.Button4.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
+        Me.Button4.Location = New System.Drawing.Point(10, 317)
+        Me.Button4.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Button4.Name = "Button4"
         Me.Button4.Size = New System.Drawing.Size(168, 39)
         Me.Button4.TabIndex = 4
@@ -81,10 +81,10 @@ Partial Class Form5
         'Button3
         '
         Me.Button3.Font = New System.Drawing.Font("Arial Narrow", 11.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Button3.Location = New System.Drawing.Point(13, 294)
-        Me.Button3.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
+        Me.Button3.Location = New System.Drawing.Point(10, 239)
+        Me.Button3.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Button3.Name = "Button3"
-        Me.Button3.Size = New System.Drawing.Size(168, 34)
+        Me.Button3.Size = New System.Drawing.Size(126, 28)
         Me.Button3.TabIndex = 3
         Me.Button3.Text = "Expenses"
         Me.Button3.UseVisualStyleBackColor = True
@@ -97,25 +97,26 @@ Partial Class Form5
         Me.Panel1.Controls.Add(Me.Button2)
         Me.Panel1.Controls.Add(Me.Button4)
         Me.Panel1.Controls.Add(Me.Button3)
-        Me.Panel1.Location = New System.Drawing.Point(0, 2)
-        Me.Panel1.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
+        Me.Panel1.Location = New System.Drawing.Point(9, 2)
+        Me.Panel1.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Panel1.Name = "Panel1"
-        Me.Panel1.Size = New System.Drawing.Size(231, 731)
+        Me.Panel1.Size = New System.Drawing.Size(164, 482)
         Me.Panel1.TabIndex = 12
         '
         'Label1
         '
         Me.Label1.BackColor = System.Drawing.Color.Teal
-        Me.Label1.Location = New System.Drawing.Point(236, 2)
+        Me.Label1.Location = New System.Drawing.Point(177, 2)
+        Me.Label1.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(717, 98)
+        Me.Label1.Size = New System.Drawing.Size(538, 80)
         Me.Label1.TabIndex = 13
         Me.Label1.Text = "Expenses"
         '
         'Button6
         '
-        Me.Button6.Location = New System.Drawing.Point(960, 34)
-        Me.Button6.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
+        Me.Button6.Location = New System.Drawing.Point(720, 28)
+        Me.Button6.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Button6.Name = "Button6"
         Me.Button6.Size = New System.Drawing.Size(128, 50)
         Me.Button6.TabIndex = 14
@@ -130,10 +131,10 @@ Partial Class Form5
         Me.flpExpenses.AutoScroll = True
         Me.flpExpenses.BackColor = System.Drawing.Color.Honeydew
         Me.flpExpenses.FlowDirection = System.Windows.Forms.FlowDirection.TopDown
-        Me.flpExpenses.Location = New System.Drawing.Point(236, 121)
-        Me.flpExpenses.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
+        Me.flpExpenses.Location = New System.Drawing.Point(177, 98)
+        Me.flpExpenses.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.flpExpenses.Name = "flpExpenses"
-        Me.flpExpenses.Size = New System.Drawing.Size(1123, 551)
+        Me.flpExpenses.Size = New System.Drawing.Size(842, 448)
         Me.flpExpenses.TabIndex = 15
         Me.flpExpenses.WrapContents = False
         '
@@ -141,12 +142,11 @@ Partial Class Form5
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(1465, 736)
+        Me.ClientSize = New System.Drawing.Size(1099, 598)
         Me.Controls.Add(Me.flpExpenses)
-        Me.Controls.Add(Me.Button6)
         Me.Controls.Add(Me.Label1)
         Me.Controls.Add(Me.Panel1)
-        Me.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
+        Me.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
         Me.Name = "Form5"
         Me.Text = "Form5"
         Me.Panel1.ResumeLayout(False)
