@@ -307,12 +307,14 @@ Partial Class Form2
         '
         'lblTransactionCount
         '
-        Me.Label4.AutoSize = True
-        Me.Label4.Location = New System.Drawing.Point(22, 48)
-        Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(18, 22)
-        Me.Label4.TabIndex = 1
-        Me.Label4.Text = "0"
+
+        Me.lblTransactionCount.AutoSize = True
+        Me.lblTransactionCount.Location = New System.Drawing.Point(22, 48)
+        Me.lblTransactionCount.Name = "lblTransactionCount"
+        Me.lblTransactionCount.Size = New System.Drawing.Size(18, 22)
+        Me.lblTransactionCount.TabIndex = 1
+        Me.lblTransactionCount.Text = "0"
+
         '
         'transaction
         '
