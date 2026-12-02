@@ -59,9 +59,9 @@ Partial Class Form4
         Me.GroupBox1.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.GroupBox1.ForeColor = System.Drawing.SystemColors.ButtonFace
         Me.GroupBox1.Location = New System.Drawing.Point(54, 158)
-        Me.GroupBox1.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.GroupBox1.Margin = New System.Windows.Forms.Padding(2)
         Me.GroupBox1.Name = "GroupBox1"
-        Me.GroupBox1.Padding = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.GroupBox1.Padding = New System.Windows.Forms.Padding(2)
         Me.GroupBox1.Size = New System.Drawing.Size(244, 278)
         Me.GroupBox1.TabIndex = 12
         Me.GroupBox1.TabStop = False
@@ -70,7 +70,7 @@ Partial Class Form4
         'dtpIncomeDate
         '
         Me.dtpIncomeDate.Location = New System.Drawing.Point(76, 48)
-        Me.dtpIncomeDate.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.dtpIncomeDate.Margin = New System.Windows.Forms.Padding(2)
         Me.dtpIncomeDate.Name = "dtpIncomeDate"
         Me.dtpIncomeDate.Size = New System.Drawing.Size(151, 21)
         Me.dtpIncomeDate.TabIndex = 20
@@ -78,7 +78,7 @@ Partial Class Form4
         'txtAmount
         '
         Me.txtAmount.Location = New System.Drawing.Point(76, 141)
-        Me.txtAmount.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.txtAmount.Margin = New System.Windows.Forms.Padding(2)
         Me.txtAmount.Name = "txtAmount"
         Me.txtAmount.Size = New System.Drawing.Size(151, 21)
         Me.txtAmount.TabIndex = 18
@@ -112,9 +112,9 @@ Partial Class Form4
         Me.GroupBox2.Font = New System.Drawing.Font("Arial Rounded MT Bold", 9.75!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.GroupBox2.ForeColor = System.Drawing.SystemColors.ButtonFace
         Me.GroupBox2.Location = New System.Drawing.Point(377, 158)
-        Me.GroupBox2.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.GroupBox2.Margin = New System.Windows.Forms.Padding(2)
         Me.GroupBox2.Name = "GroupBox2"
-        Me.GroupBox2.Padding = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.GroupBox2.Padding = New System.Windows.Forms.Padding(2)
         Me.GroupBox2.Size = New System.Drawing.Size(297, 278)
         Me.GroupBox2.TabIndex = 13
         Me.GroupBox2.TabStop = False
@@ -125,7 +125,7 @@ Partial Class Form4
         Me.cmbCategory.FormattingEnabled = True
         Me.cmbCategory.Items.AddRange(New Object() {"Housing", "Transportation", "Grocery", "Entertainment", "Personal Care", "Miscellaneous"})
         Me.cmbCategory.Location = New System.Drawing.Point(109, 57)
-        Me.cmbCategory.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.cmbCategory.Margin = New System.Windows.Forms.Padding(2)
         Me.cmbCategory.Name = "cmbCategory"
         Me.cmbCategory.Size = New System.Drawing.Size(128, 23)
         Me.cmbCategory.TabIndex = 1
@@ -133,7 +133,7 @@ Partial Class Form4
         'txtDescription
         '
         Me.txtDescription.Location = New System.Drawing.Point(109, 155)
-        Me.txtDescription.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.txtDescription.Margin = New System.Windows.Forms.Padding(2)
         Me.txtDescription.Name = "txtDescription"
         Me.txtDescription.Size = New System.Drawing.Size(128, 23)
         Me.txtDescription.TabIndex = 19
@@ -162,7 +162,7 @@ Partial Class Form4
         '
         Me.Button1.Font = New System.Drawing.Font("Microsoft YaHei UI", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Button1.Location = New System.Drawing.Point(217, 448)
-        Me.Button1.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.Button1.Margin = New System.Windows.Forms.Padding(2)
         Me.Button1.Name = "Button1"
         Me.Button1.Size = New System.Drawing.Size(242, 37)
         Me.Button1.TabIndex = 14
@@ -173,7 +173,7 @@ Partial Class Form4
         '
         Me.Button2.Font = New System.Drawing.Font("Arial Narrow", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Button2.Location = New System.Drawing.Point(24, 4)
-        Me.Button2.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.Button2.Margin = New System.Windows.Forms.Padding(2)
         Me.Button2.Name = "Button2"
         Me.Button2.Size = New System.Drawing.Size(105, 35)
         Me.Button2.TabIndex = 15
@@ -185,13 +185,13 @@ Partial Class Form4
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.BackColor = System.Drawing.Color.DarkSlateGray
-        Me.ClientSize = New System.Drawing.Size(733, 496)
+        Me.ClientSize = New System.Drawing.Size(731, 496)
         Me.Controls.Add(Me.Button2)
         Me.Controls.Add(Me.Button1)
         Me.Controls.Add(Me.GroupBox2)
         Me.Controls.Add(Me.GroupBox1)
         Me.Controls.Add(Me.Label1)
-        Me.Margin = New System.Windows.Forms.Padding(2, 2, 2, 2)
+        Me.Margin = New System.Windows.Forms.Padding(2)
         Me.Name = "Form4"
         Me.Text = "Form4"
         Me.GroupBox1.ResumeLayout(False)
