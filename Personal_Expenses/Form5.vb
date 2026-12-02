@@ -52,13 +52,16 @@ Public Class Form5
     '========================================
     ' GET TABLE WIDTH
     '========================================
+
+
     Function GetTableWidth() As Integer
 
-        Return Math.Max(650,
-            flpExpenses.ClientSize.Width -
-            SystemInformation.VerticalScrollBarWidth - 10)
+        Return Math.Max(300,
+        flpExpenses.ClientSize.Width -
+        SystemInformation.VerticalScrollBarWidth - 20)
 
     End Function
+
 
 
     '========================================
@@ -135,15 +138,16 @@ Public Class Form5
         Dim tableWidth As Integer = GetTableWidth()
 
         ' COLUMN WIDTHS
+
         Dim idWidth As Integer = CInt(tableWidth * 0.09)
         Dim categoryWidth As Integer = CInt(tableWidth * 0.15)
-        Dim descriptionWidth As Integer = CInt(tableWidth * 0.24)
+        Dim descriptionWidth As Integer = CInt(tableWidth * 0.22)
         Dim amountWidth As Integer = CInt(tableWidth * 0.13)
         Dim dateWidth As Integer = CInt(tableWidth * 0.17)
 
         Dim actionWidth As Integer = tableWidth -
-            idWidth - categoryWidth - descriptionWidth -
-            amountWidth - dateWidth
+    idWidth - categoryWidth - descriptionWidth -
+    amountWidth - dateWidth
 
         ' ROW PANEL
         Dim rowPanel As New Panel With {
@@ -559,6 +563,19 @@ Public Class Form5
             Form1.Show()
             Me.Hide()
 
+        End If
+
+    End Sub
+
+    Private Sub Button4_Click(sender As Object, e As EventArgs) Handles Button4.Click
+        Form7.Show()
+        Me.Hide()
+    End Sub
+
+    Private Sub Form5_Resize(sender As Object, e As EventArgs) Handles MyBase.Resize
+
+        If Me.WindowState <> FormWindowState.Minimized Then
+            LoadExpensesData()
         End If
 
     End Sub

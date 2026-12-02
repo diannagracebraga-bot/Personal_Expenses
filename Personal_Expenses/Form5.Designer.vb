@@ -67,7 +67,7 @@ Partial Class Form5
         Me.Button4.Name = "Button4"
         Me.Button4.Size = New System.Drawing.Size(94, 39)
         Me.Button4.TabIndex = 4
-        Me.Button4.Text = "Report"
+        Me.Button4.Text = "Transaction"
         Me.Button4.UseVisualStyleBackColor = True
         '
         'Button3
@@ -118,7 +118,7 @@ Partial Class Form5
         Me.flpExpenses.FlowDirection = System.Windows.Forms.FlowDirection.TopDown
         Me.flpExpenses.Location = New System.Drawing.Point(245, 138)
         Me.flpExpenses.Name = "flpExpenses"
-        Me.flpExpenses.Size = New System.Drawing.Size(842, 448)
+        Me.flpExpenses.Size = New System.Drawing.Size(916, 499)
         Me.flpExpenses.TabIndex = 15
         Me.flpExpenses.WrapContents = False
         '
@@ -126,7 +126,7 @@ Partial Class Form5
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(1099, 598)
+        Me.ClientSize = New System.Drawing.Size(1214, 649)
         Me.Controls.Add(Me.flpExpenses)
         Me.Controls.Add(Me.Button6)
         Me.Controls.Add(Me.Label1)

@@ -91,7 +91,7 @@ Partial Class Form3
         Me.Button4.Name = "Button4"
         Me.Button4.Size = New System.Drawing.Size(86, 34)
         Me.Button4.TabIndex = 4
-        Me.Button4.Text = "Report"
+        Me.Button4.Text = "Transaction"
         Me.Button4.UseVisualStyleBackColor = True
         '
         'Button3
@@ -171,7 +171,7 @@ Partial Class Form3
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(1094, 603)
+        Me.ClientSize = New System.Drawing.Size(1205, 691)
         Me.Controls.Add(Me.flpIncome)
         Me.Controls.Add(Me.Button6)
         Me.Controls.Add(Me.Label1)
