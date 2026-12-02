@@ -15,7 +15,7 @@ Public Class Form4
 
             Form2.LoadDashboardData()
 
-            Form2.Show()
+            Form3.Show()
             Me.Hide()
 
         Catch ex As Exception

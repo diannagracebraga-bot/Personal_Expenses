@@ -49,10 +49,10 @@ Public Class Form3
 
         Dim tableWidth As Integer = GetTableWidth()
 
-        Dim idWidth As Integer = CInt(tableWidth * 0.09)
-        Dim dateWidth As Integer = CInt(tableWidth * 0.16)
-        Dim categoryWidth As Integer = CInt(tableWidth * 0.17)
-        Dim descriptionWidth As Integer = CInt(tableWidth * 0.23)
+        Dim idWidth As Integer = CInt(tableWidth * 0.1)
+        Dim dateWidth As Integer = CInt(tableWidth * 0.17)
+        Dim categoryWidth As Integer = CInt(tableWidth * 0.18)
+        Dim descriptionWidth As Integer = CInt(tableWidth * 0.25)
         Dim amountWidth As Integer = CInt(tableWidth * 0.13)
 
         Dim actionWidth As Integer = tableWidth -
@@ -96,7 +96,7 @@ Public Class Form3
     Function GetTableWidth() As Integer
 
         Return flpIncome.ClientSize.Width -
-           SystemInformation.VerticalScrollBarWidth - 20
+           SystemInformation.VerticalScrollBarWidth - 10
 
     End Function
 
@@ -122,15 +122,16 @@ Public Class Form3
 
         Dim tableWidth As Integer = GetTableWidth()
 
+
         Dim idWidth As Integer = CInt(tableWidth * 0.1)
-        Dim dateWidth As Integer = CInt(tableWidth * 0.17)
-        Dim categoryWidth As Integer = CInt(tableWidth * 0.18)
-        Dim descriptionWidth As Integer = CInt(tableWidth * 0.25)
-        Dim amountWidth As Integer = CInt(tableWidth * 0.13)
+        Dim dateWidth As Integer = CInt(tableWidth * 0.15)
+        Dim categoryWidth As Integer = CInt(tableWidth * 0.17)
+        Dim descriptionWidth As Integer = CInt(tableWidth * 0.22)
+        Dim amountWidth As Integer = CInt(tableWidth * 0.14)
 
         Dim actionWidth As Integer = tableWidth -
-            idWidth - dateWidth - categoryWidth -
-            descriptionWidth - amountWidth
+    idWidth - dateWidth - categoryWidth -
+    descriptionWidth - amountWidth
 
         Dim rowPanel As New Panel With {
             .Width = tableWidth,
@@ -158,43 +159,51 @@ Public Class Form3
         x += amountWidth
 
 
-        ' UPDATE BUTTON
+
+        '====================================
+        ' ACTIONS
+        '====================================
+
         Dim btnUpdate As New Button With {
-    .Text = "Update",
-    .Location = New Point(x + 5, 7),
-    .Size = New Size(75, 28),
-    .BackColor = Color.WhiteSmoke,
-    .FlatStyle = FlatStyle.Flat
-}
+            .Text = "Update",
+            .Size = New Size(65, 28),
+            .BackColor = Color.WhiteSmoke,
+            .FlatStyle = FlatStyle.Flat
+        }
 
-        ' DELETE BUTTON
         Dim btnDelete As New Button With {
-    .Text = "Delete",
-    .Location = New Point(x + 85, 7),
-    .Size = New Size(75, 28),
-    .BackColor = Color.WhiteSmoke,
-    .FlatStyle = FlatStyle.Flat
-}
+            .Text = "Delete",
+            .Size = New Size(65, 28),
+            .BackColor = Color.WhiteSmoke,
+            .FlatStyle = FlatStyle.Flat
+        }
 
+        Dim actionStart As Integer = x + 5
 
+        btnUpdate.Location = New Point(actionStart, 7)
+        btnDelete.Location = New Point(actionStart + 70, 7)
+
+        btnUpdate.FlatAppearance.BorderColor = Color.LightGray
         btnDelete.FlatAppearance.BorderColor = Color.LightGray
 
-        ' UPDATE EVENT
+        ' UPDATE EVENT - ONLY ONCE
         AddHandler btnUpdate.Click,
             Sub(sender, e)
                 UpdateIncome(id, category, description, amount, incomeDate)
             End Sub
 
-        ' DELETE EVENT
+        ' DELETE EVENT - ONLY ONCE
         AddHandler btnDelete.Click,
             Sub(sender, e)
                 DeleteIncome(id)
             End Sub
 
+        ' ADD BUTTONS - ONLY ONCE
         rowPanel.Controls.Add(btnUpdate)
         rowPanel.Controls.Add(btnDelete)
 
         flpIncome.Controls.Add(rowPanel)
+
 
     End Sub
 
@@ -495,6 +504,27 @@ Public Class Form3
             Form1.Show()
             Me.Hide()
         End If
+
+    End Sub
+
+    Private Sub Button4_Click(sender As Object, e As EventArgs) Handles Button4.Click
+        Form7.Show()
+        Me.Hide()
+    End Sub
+
+    Private Sub Form3_Resize(sender As Object, e As EventArgs) Handles MyBase.Resize
+
+        If Me.WindowState <> FormWindowState.Minimized Then
+            LoadIncomeData()
+        End If
+
+    End Sub
+
+
+    ' REFRESH INCOME WHEN FORM BECOMES ACTIVE
+    Private Sub Form3_Activated(sender As Object, e As EventArgs) Handles MyBase.Activated
+
+        LoadIncomeData()
 
     End Sub
 

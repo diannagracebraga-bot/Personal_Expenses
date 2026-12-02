@@ -26,7 +26,26 @@ Public Class Form2
             Else
                 lblTotalExpenses.Text = "₱" & Convert.ToDecimal(totalExpenses).ToString("N2")
             End If
+
+
+            '========================================
+            ' TOTAL TRANSACTION COUNT
+            '========================================
+            Dim transactionCount As Integer = 0
+
+            Using cmd As New MySqlCommand(
+    "SELECT " &
+    "(SELECT COUNT(*) FROM income) + " &
+    "(SELECT COUNT(*) FROM expenses)", con)
+
+                transactionCount = Convert.ToInt32(cmd.ExecuteScalar())
+
+            End Using
+
+            lblTransactionCount.Text = transactionCount.ToString()
+
             con.Close()
+
 
 
 
@@ -69,4 +88,36 @@ Public Class Form2
         End If
 
     End Sub
+
+    Private Sub Button4_Click(sender As Object, e As EventArgs) Handles Button4.Click
+        Form7.Show()
+        Form7.LoadTransactionLogs()
+        Me.Hide()
+    End Sub
+
+
+    Private Sub Form2_Activated(sender As Object, e As EventArgs) Handles MyBase.Activated
+
+        LoadDashboardData()
+
+    End Sub
+
+
+    Private Sub Form2_Resize(sender As Object, e As EventArgs) Handles MyBase.Resize
+
+        Dim contentWidth As Integer = Me.ClientSize.Width - Panel1.Width
+
+        Dim totalCardsWidth As Integer =
+        Panel2.Width + Panel3.Width + Panel4.Width + 40
+
+        Dim startX As Integer =
+        Panel1.Width + (contentWidth - totalCardsWidth) \ 2
+
+        Panel2.Left = startX
+        Panel3.Left = Panel2.Right + 20
+        Panel4.Left = Panel3.Right + 20
+
+    End Sub
+
+
 End Class
